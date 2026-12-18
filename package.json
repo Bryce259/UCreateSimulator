@@ -1,6 +1,6 @@
 {
   "name": "ucreate-simulator",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "An accessible desktop simulator of UCreate Music",
   "author": "Bryce Belcher",
   "main": "electron/main.js",
